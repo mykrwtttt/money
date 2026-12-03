@@ -1,387 +1,302 @@
-# VIRAL ROBLOX STORY TEMPLATES
-## Ready-Made Story Concepts, Hooks, Plots & Twists
+# VIRAL ROBLOX STORY CREATOR — SKILL
 
-Use this document as a library of story ideas for creating viral-style Roblox animated YouTube Shorts.
+## PURPOSE
 
-These are premade story templates, NOT instructions or tutorials.
+Create highly engaging, original Roblox-style animated story scripts for YouTube Shorts.
 
-Select a suitable concept, develop its characters, introduce original details, and turn it into a complete story with a satisfying ending.
+This skill focuses on the current Roblox storytime / "In This Town" style:
+- Strange fictional towns with unusual rules
+- Family secrets, favoritism, betrayal and unexpected relationships
+- School systems, rankings, competitions and social hierarchies
+- Unusual births, identities, inheritances and transformations
+- Strange fictional traditions, jobs, laws and social expectations
+- Emotional stories with absurd situations and clever twists
 
-Do not copy the examples word-for-word. Expand and customize them.
+These are stories about fictional Roblox characters living in fictional worlds. They are NOT stories about playing Roblox, joining servers, gaming challenges or gameplay.
 
----
-
-# CATEGORY 1: IN THIS TOWN...
-
-### Template 1 — In This Town, Your Height Determines Your Wealth
-**Hook:** "In this town, your height decides how rich you are."
-
-Story:
-- Everyone is born with a normal height.
-- At age 13, their height determines their future social status.
-- Tall people live in luxurious houses.
-- Short people are treated as poor.
-- The protagonist is unusually short.
-- One day, their height starts increasing every time someone insults them.
-- Their classmates begin treating them differently.
-- The protagonist discovers that the town's entire system hides a terrible secret.
-- Final twist: The tallest person in town is actually the one controlling everyone's heights.
-
-### Template 2 — In This Town, You Must Marry Your Opposite
-**Hook:** "In this town, everyone is forced to marry someone completely opposite to them."
-
-Story:
-- The protagonist is paired with someone they dislike.
-- Everyone believes the system is perfect.
-- Their assigned partner behaves strangely.
-- They discover the system is hiding people's real personalities.
-- The protagonist must choose between following the rules and protecting someone.
-
-### Template 3 — In This Town, Everyone Has a Number Above Their Head
-**Hook:** "Everyone in my town has a number above their head, but mine was different."
-
-Story:
-- Numbers represent people's popularity.
-- High-numbered people receive special treatment.
-- The protagonist has a number nobody has ever seen.
-- Their number changes whenever they help someone.
-- The most popular person tries to steal their ability.
-- The protagonist discovers what the numbers actually mean.
-
-### Template 4 — In This Town, You Lose One Year Every Time You Lie
-**Hook:** "In this town, every lie costs you one year of your life."
-
-Story:
-- The protagonist lies about something small.
-- They discover the strange town rule.
-- They struggle to tell the truth about a big secret.
-- Their best friend is in danger because of a lie.
-- The protagonist makes a difficult decision.
-- Ending reveals the real reason the town created this rule.
+The goal is to make viewers curious enough to keep watching until the final reveal.
 
 ---
 
-# CATEGORY 2: EVERY TIME I...
+## 1. UNDERSTAND THE STORY STYLE
 
-### Template 5 — Every Time I Cry, I Become Richer
-**Hook:** "Every time I cried, money appeared in my room."
+A strong story usually has:
 
-Story:
-- The protagonist discovers a strange ability.
-- They initially use it to help their family.
-- Friends begin taking advantage of them.
-- They deliberately make the protagonist upset.
-- The protagonist realizes the money comes with an unexpected cost.
-- Final emotional decision: choose money or someone they love.
+1. **An instantly understandable premise:** A strange rule, situation or personal problem.
+2. **A relatable character:** Someone the viewer can understand or sympathize with.
+3. **A clear conflict:** The premise causes a real problem for the character.
+4. **Escalation:** Each scene makes the situation more surprising or complicated.
+5. **A satisfying reveal:** The ending changes how viewers understand what happened.
+6. **A memorable final moment:** Something viewers may want to discuss or share.
 
-### Template 6 — Every Time Someone Insults Me, I Become Stronger
-**Hook:** "My classmates made fun of me, but they didn't know what happened next."
+Do not blindly follow one formula. Some stories should feel emotional, others funny, mysterious, absurd, dramatic or surprising.
 
-Story:
-- The protagonist is bullied at school.
-- Every insult gives them a new ability.
-- Their classmates accidentally make them extremely powerful.
-- A popular student discovers the secret.
-- They try to manipulate the protagonist.
-- The protagonist learns that strength is not about revenge.
-
-### Template 7 — Every Time I Touch Someone, I See Their Future
-**Hook:** "I accidentally touched my teacher and saw something terrifying."
-
-Story:
-- The protagonist discovers the ability.
-- They see ordinary futures at first.
-- They discover a close friend's future is unusual.
-- Nobody believes their warnings.
-- They try to change what they saw.
-- The ending reveals that one vision was misunderstood.
-
-### Template 8 — Every Time I Fall Asleep, I Wake Up in Someone Else's Life
-**Hook:** "I went to sleep as myself, but woke up as the richest kid in school."
-
-Story:
-- The protagonist wakes up in a different person's life.
-- They experience several different lifestyles.
-- They discover a connection between the people.
-- Someone realizes what is happening.
-- The protagonist must uncover the reason before losing their real identity.
-
-### Template 9 — Every Time Someone Says My Name, Something Changes
-**Hook:** "My name became the most dangerous word in school."
-
-Story:
-- Strange things happen whenever people say the protagonist's name.
-- Rumors spread throughout school.
-- People begin avoiding them.
-- Someone intentionally uses their name to cause trouble.
-- The protagonist discovers the ability has a hidden condition.
+The story must feel like someone came up with an interesting fictional situation—not like an AI filled in a template.
 
 ---
 
-# CATEGORY 3: SCHOOL DRAMA & POPULARITY
+## 2. ORIGINAL STORY IDEA LIBRARY
 
-### Template 10 — I Became the Most Popular Kid Overnight
-**Hook:** "Yesterday nobody knew I existed. Today everyone wanted to be my friend."
+Use these as inspiration, not scripts to copy. Change the characters, world, conflict and ending. Combine unrelated concepts when it creates something genuinely interesting.
 
-Story:
-- The protagonist is ignored at school.
-- An unexpected event makes them famous.
-- They enjoy the attention.
-- Their old friends become distant.
-- They discover someone engineered their popularity.
-- The final decision tests their loyalty.
+### A. Strange towns and fictional rules
 
-### Template 11 — My School Has a Secret Richest Student
-**Hook:** "Everyone thought the principal was the richest person in school. They were wrong."
+1. In this town, your house chooses your family—but mine chose people who had disappeared.
+2. Everyone in our town receives a letter on their thirteenth birthday. Mine was addressed to someone who died years ago.
+3. In this town, every family has to exchange one member with another family once a year.
+4. Our town has two suns, but one only appears above houses where someone is lying.
+5. Every person in our town has a portrait in the town hall. One day, mine started changing before I did.
+6. In this town, children choose their parents at a ceremony. My little brother chose a stranger.
+7. Everyone in our town gets one day to live as the mayor. My turn revealed why nobody wanted the job.
+8. Our town celebrates the same birthday every year, but one family keeps getting older.
 
-Story:
-- Students compete for social status.
-- A mysterious student arrives.
-- Nobody knows their real identity.
-- The protagonist discovers their secret.
-- Several students attempt to expose them.
-- The ending reveals why the student was hiding their identity.
+### B. Family drama and secrets
 
-### Template 12 — The New Student Knew Everyone's Secrets
-**Hook:** "A new student joined our class, and within one day, everyone's life changed."
+9. My parents kept a dinner table set for someone who supposedly never existed.
+10. My sister inherited our entire family business, but the will had my name hidden inside it.
+11. My family treated me like a guest in our own house. Then I found the original family photo.
+12. My twin and I were raised in different houses, but our parents accidentally invited us both to the same birthday.
+13. My parents gave my room to a stranger while I was away. They claimed he had always lived there.
+14. Everyone thought my grandmother was poor until the entire town showed up at her old house.
+15. My brother was the favourite child until the school accidentally sent home his real report card.
+16. My family had one rule: never open the blue bedroom. My little sister moved into it.
 
-Story:
-- A mysterious new student arrives.
-- They reveal secrets about different classmates.
-- The school becomes suspicious.
-- The protagonist discovers how the student knows everything.
-- One final secret changes the entire situation.
+### C. School and social hierarchy
 
-### Template 13 — My Best Friend Became My Biggest Enemy
-**Hook:** "My best friend and I promised never to betray each other. Then something happened."
+17. At our school, students are assigned a future career on their first day. Mine said "Principal's Replacement."
+18. Our school has a class for students who have been expelled from the future.
+19. The school gave every student a popularity score, but the highest-ranked student had no friends.
+20. Every student gets a locker that shows their biggest secret. Mine was completely empty.
+21. Our school holds a yearly competition where parents choose which child gets to stay.
+22. I was placed in the lowest class, but the teacher kept calling me by the name of the top student.
+23. The new student knew every teacher's secret, even though she had never attended school before.
+24. Our school banned one ordinary word. Then the principal accidentally said it during graduation.
 
-Story:
-- Two friends share everything.
-- A competition creates jealousy.
-- One friend receives an unexpected opportunity.
-- Their relationship starts falling apart.
-- A misunderstanding causes a major conflict.
-- Final reveal exposes what actually happened.
+### D. Identity, mystery and unusual situations
 
-### Template 14 — I Pretended to Be Poor at a Rich School
-**Hook:** "I pretended to be poor at the most expensive school in town."
+25. I received a family photo with myself in it—but it was taken twenty years before I was born.
+26. Everyone remembered my older brother, but I was the only person who could see him.
+27. My reflection started wearing a different school uniform.
+28. I was adopted by the only family in town that didn't have a family name.
+29. A stranger kept receiving all my birthday presents, and my parents knew exactly who he was.
+30. My name appeared on the town's missing-person board while I was standing right in front of it.
+31. I was hired for a job that my future self had already quit.
+32. The new kid knew what everyone would become, except me.
 
-Story:
-- The protagonist joins an elite school.
-- They hide their family's real identity.
-- Other students mistreat them.
-- One genuine friend treats them differently.
-- Their secret is exposed.
-- The ending reveals who actually cared about them.
+### E. Absurd but emotional premises
 
----
-
-# CATEGORY 4: SECRET POWERS & TRANSFORMATIONS
-
-### Template 15 — I Was Born With an Invisible Power
-**Hook:** "Everyone thought I was powerless, but nobody could see what I could do."
-
-Story:
-- The protagonist appears ordinary.
-- Everyone else has visible powers.
-- They discover their ability accidentally.
-- Their power becomes stronger under unusual conditions.
-- A powerful character wants to control it.
-- The protagonist uses it to save someone.
-
-### Template 16 — My Shadow Has a Different Personality
-**Hook:** "My shadow started moving even when I wasn't."
-
-Story:
-- The protagonist notices strange movements.
-- Their shadow begins communicating.
-- It predicts things before they happen.
-- The protagonist starts trusting it.
-- They discover the shadow is hiding something.
-- Final twist reveals its true identity.
-
-### Template 17 — I Could See Everyone's Real Appearance
-**Hook:** "Everyone looked normal until I removed my glasses."
-
-Story:
-- The protagonist discovers unusual vision.
-- Popular students look different from their public image.
-- They discover a hidden pattern.
-- Someone notices they can see through appearances.
-- The protagonist uncovers a surprising truth.
-
-### Template 18 — I Could Freeze Time for Ten Seconds
-**Hook:** "I accidentally froze time during my school exam."
-
-Story:
-- The protagonist discovers the ability.
-- They use it for harmless advantages.
-- Their actions create unexpected problems.
-- They try to save someone during a critical moment.
-- The ability stops working when they need it most.
+33. In our town, children choose one memory to give to their parents every birthday. My mother gave mine back.
+34. My family owned the only shop that sold second chances, but my father refused to let me buy one.
+35. Everyone in our town had a personal assistant. Mine was an old man who claimed he used to be me.
+36. Our town's richest family adopted the poorest child every year. This year, the child refused.
+37. Every family received a mystery guest for dinner once a month. Ours arrived with our family surname.
+38. My little brother was famous across town, but nobody knew what he had actually done.
+39. Our family was selected to represent the perfect household. Then the judges met us separately.
+40. I spent years trying to join the town's most respected family, only to discover they were trying to become like mine.
 
 ---
 
-# CATEGORY 5: FAMILY DRAMA & EMOTIONAL STORIES
+## 3. IDEA QUALITY RULES
 
-### Template 19 — My Parents Had a Favorite Child
-**Hook:** "My parents loved my brother more than me, and I finally discovered why."
+Before writing a script, evaluate every idea.
 
-Story:
-- The protagonist feels ignored.
-- Their sibling receives special treatment.
-- A family event makes the situation worse.
-- The protagonist discovers a hidden family secret.
-- Their understanding of the situation changes.
-- End with an emotional reconciliation or meaningful decision.
+Reject an idea if:
+- It is just a familiar premise with a different object or number.
+- The hook sounds interesting but there is no real story behind it.
+- The conflict can be resolved immediately.
+- The ending is random and unrelated to the setup.
+- It relies on repeated coincidences instead of character decisions.
+- It feels like a generic AI-generated story.
+- It copies a recognizable creator's exact story, characters or wording.
 
-### Template 20 — My Poor Mother Was Secretly a Millionaire
-**Hook:** "My mother worked every day, but she was hiding something enormous."
+Prefer ideas that have:
+- A specific and unusual situation.
+- A clear reason the main character cares.
+- A conflict that grows naturally.
+- At least one surprising but logical development.
+- A twist that feels earned by earlier details.
+- A premise that can be understood from one sentence.
 
-Story:
-- The protagonist is embarrassed by their family's lifestyle.
-- Their classmates make fun of them.
-- They discover their mother has a secret.
-- The secret changes their understanding of her sacrifices.
-- The ending focuses on family rather than wealth.
-
-### Template 21 — My Parents Sold My Room to My Brother
-**Hook:** "I came home from school and discovered my entire room was gone."
-
-Story:
-- The protagonist returns home.
-- Their belongings have disappeared.
-- Their parents give an unbelievable explanation.
-- The protagonist investigates.
-- A hidden family problem is revealed.
-- End with an emotional but satisfying resolution.
+**Important:** Do not force every story to begin with "In this town". Use different openings, such as:
+- "My parents never let me meet my older sister..."
+- "The school called my house about a student who didn't exist."
+- "I thought my family was ordinary until..."
+- "Everyone in our town knew the old train was empty. Then it stopped at my house."
+- "My brother got everything he wanted. Until the day he asked for me."
 
 ---
 
-# CATEGORY 6: MYSTERY & UNEXPECTED TWISTS
+## 4. SCRIPT STRUCTURE
 
-### Template 22 — Someone Was Living Inside My House
-**Hook:** "My family had five members, but our security camera showed six."
+For a video under 90 seconds, aim for approximately 60–85 seconds.
 
-Story:
-- The protagonist notices unusual events.
-- Strange objects appear.
-- Nobody believes them.
-- They investigate with a friend.
-- The mystery becomes more personal.
-- Reveal who the sixth person really is.
+Use this flexible structure:
 
-### Template 23 — My Future Self Sent Me a Message
-**Hook:** "I received a message from myself, dated ten years in the future."
+### Hook — first 1–4 seconds
+Start with the strangest, most emotional or most curiosity-provoking part of the premise.
 
-Story:
-- The protagonist receives mysterious messages.
-- The messages predict ordinary events.
-- One message warns about a major mistake.
-- They try to prevent it.
-- Their actions cause unexpected consequences.
-- The final message reveals something surprising.
+Do not waste time greeting the audience or explaining the entire world.
 
-### Template 24 — Everyone Forgot Me Except One Person
-**Hook:** "One morning, everyone at school forgot who I was."
+### Setup — next 5–15 seconds
+Introduce the main character, the important rule or situation, and what the character wants.
 
-Story:
-- Friends and family do not recognize the protagonist.
-- Only one student remembers them.
-- They investigate the situation.
-- They uncover a strange connection.
-- The person who remembers them is hiding something.
-- The ending resolves why everyone forgot.
+### Escalation — middle section
+Show the consequences getting worse or stranger. Each beat should add new information or change the situation.
+
+### Twist — near the ending
+Reveal something surprising that connects to the setup. The twist must make sense when viewers think back to earlier scenes.
+
+### Final beat
+End on a strong emotional, funny, mysterious or shocking-but-age-appropriate moment. Avoid begging viewers to like, subscribe or comment.
 
 ---
 
-# CATEGORY 7: MONEY, WEALTH & LIFESTYLE
+## 5. THREE-SCRIPT SELECTION WORKFLOW
 
-### Template 25 — I Earned One Million Dollars Every Day, But...
-**Hook:** "I became a millionaire overnight, but there was one condition."
+This workflow is mandatory.
 
-Story:
-- The protagonist discovers unlimited daily money.
-- They purchase everything they wanted.
-- Their relationships begin changing.
-- The condition becomes more serious.
-- They must decide whether the money is worth the cost.
+### Stage 1 — Generate three options
 
-### Template 26 — My Poor Avatar Became the Richest Person in School
-**Hook:** "Everyone laughed at my avatar until I opened my bank account."
+Read `script.md` and this skill file.
 
-Story:
-- The protagonist is considered poor.
-- They discover a forgotten inheritance.
-- Their lifestyle changes.
-- Their classmates suddenly want friendship.
-- One person genuinely remains loyal.
-- The ending tests who deserves their trust.
+Generate exactly THREE complete, original story options.
 
-### Template 27 — Every Time I Spend Money, I Get Double Back
-**Hook:** "I spent one dollar and received two. Then things got crazy."
+Each option must have:
+- A title
+- A one-sentence premise
+- A complete narration script
+- An estimated duration
+- A short explanation of its central twist
+- A description of its visual potential
 
-Story:
-- The protagonist discovers the money ability.
-- They begin purchasing increasingly expensive things.
-- The ability attracts attention.
-- Someone attempts to exploit it.
-- The protagonist discovers its limitation.
-- Final decision brings the story to a satisfying conclusion.
+The three options must be genuinely different in their central idea and story structure. For example, do not make all three about strange town rules or all three about family betrayal.
 
----
+Make the options strong enough to produce an actual video—not just interesting titles.
 
-# CATEGORY 8: RELATIONSHIPS & FRIENDSHIP
+Do not create image prompts, storyboards, images, animations or video files at this stage.
 
-### Template 28 — My Crush Could Read My Mind
-**Hook:** "I was about to confess my feelings, but she already knew everything."
+Then stop and wait for the user to choose one.
 
-Story:
-- The protagonist develops a crush.
-- Strange conversations happen.
-- They discover their crush can hear thoughts.
-- A misunderstanding creates drama.
-- They uncover why the ability exists.
-- End with a funny or emotional resolution.
+### Stage 2 — Production package
 
-### Template 29 — I Had Two Best Friends, But One Was Fake
-**Hook:** "I trusted both of my best friends until I discovered their messages."
+Only after the user chooses a story:
 
-Story:
-- Three friends spend time together.
-- One starts acting suspiciously.
-- The protagonist discovers a secret.
-- A misunderstanding creates conflict.
-- The truth finally comes out.
-- The ending reveals who was actually loyal.
+1. Finalize the narration script.
+2. Create a consistent character bible.
+3. Divide the story into approximately 30–40 distinct visual shots, depending on the narration and pacing.
+4. Write one detailed image-generation prompt for every shot.
+5. Create a complete storyboard with shot order and timing.
+6. Add narration, captions, sound effects, music and editing instructions.
+7. Check that all visuals match the narration and character designs.
 
-### Template 30 — My Girlfriend Had a Secret Identity
-**Hook:** "I thought I knew everything about my girlfriend until I saw her at midnight."
-
-Story:
-- The protagonist notices unusual behavior.
-- They discover a hidden identity.
-- They investigate without confronting her.
-- The truth changes their relationship.
-- End with a surprising but understandable reveal.
+Do not start Stage 2 before the user chooses.
 
 ---
 
-# HOW TO USE THESE TEMPLATES
+## 6. VISUAL STORYTELLING RULES
 
-When creating a new story:
+Every image should communicate a specific moment in the story.
 
-1. Select one template from this library.
-2. Develop its premise into an original story.
-3. Create interesting characters and relationships.
-4. Add unexpected developments.
-5. Give the protagonist a clear motivation.
-6. Create a satisfying ending.
-7. Produce the complete narration and storyboard.
-8. Generate 30–40 detailed individual image prompts.
+Avoid:
+- Reusing the same character pose for several consecutive scenes.
+- Using one image to represent multiple unrelated narration lines.
+- Random decorative scenes that do not advance the story.
+- Changing a character's clothes, face, hair or colors between shots.
+- Showing characters standing still while the narration describes an important event.
 
-You may combine elements from two templates if the resulting story feels natural.
+Prefer:
+- Different camera angles and distances.
+- Clear facial expressions and readable body language.
+- Environments that make the fictional world feel real.
+- Visible actions that match the narration.
+- Foreground and background details that support the story.
+- Wide shots for locations, medium shots for interactions and close-ups for emotional moments.
 
-Never simply reproduce an example. The goal is to create fresh stories using these proven storytelling concepts.
+### Character consistency
 
-**OUTPUT STANDARD:** Every selected template must become a complete, original, entertaining Roblox animated story suitable for a 60–90-second YouTube Short.
+Create a character bible before writing the image prompts.
+
+For every recurring character, define:
+- Name and role
+- Age range
+- Roblox-style appearance
+- Hair and clothing
+- Main colors
+- Distinctive visual features
+- Personality and typical expressions
+
+Repeat the relevant character description in each image prompt. Do not rely on an image generator remembering previous prompts.
+
+### Image prompts
+
+The user will generate images individually using Meta AI.
+
+Arena must write prompts only. Do not generate images or videos during planning.
+
+Each prompt must:
+- Describe the exact scene and action.
+- Identify every character visible.
+- Include consistent character appearances.
+- Specify camera angle and composition.
+- Specify lighting, environment and mood.
+- Use high-quality, colorful Roblox-inspired 3D animation aesthetics.
+- Be composed for a vertical 9:16 frame.
+- Avoid text, watermarks, logos and unnecessary UI elements.
+
+Give every image a unique shot number and a clear filename suggestion.
+
+---
+
+## 7. EDITING AND PACING
+
+The finished video must be vertical 9:16 and no longer than 90 seconds.
+
+Aim for a lively pace without making narration difficult to understand.
+
+- Change visuals when the narration introduces a new action, location, character or important detail.
+- Use cuts, zooms, pans and occasional transitions to maintain movement.
+- Avoid holding an unchanging image for too long.
+- Use readable captions positioned around the lower-to-middle area, without covering important character actions.
+- Highlight important words with selective color changes and emphasis.
+- Use sound effects to support events, not randomly.
+- Keep background music below the narration.
+- Make the final reveal visually clear and easy to understand.
+
+Do not add effects just to make the video look busy. Every edit should support the story.
+
+---
+
+## 8. FINAL QUALITY CHECK
+
+Before presenting the three scripts, ask:
+
+- Would the opening make someone curious?
+- Is the central premise specific and easy to understand?
+- Are the three options genuinely different?
+- Does the main character have a clear motivation?
+- Does each story develop rather than repeat itself?
+- Is the twist connected to earlier details?
+- Can this story be shown visually with Roblox characters?
+- Is the narration natural and easy to follow?
+- Does the estimated runtime stay below 90 seconds?
+
+Before delivering the production package, ask:
+
+- Are all recurring characters visually consistent?
+- Does every image prompt show a distinct story moment?
+- Do the shots follow the narration in the correct order?
+- Are the prompts detailed enough for Meta AI?
+- Are captions, audio and editing instructions included?
+- Does the finished plan stay within the 90-second limit?
+
+If a story fails these checks, improve it before presenting it.
+
+---
+
+## CORE RULE
+
+Original storytelling comes before production quantity.
+
+Do not generate three rushed, generic scripts just to satisfy the number three. Create three distinct stories with strong premises, believable character motivations, escalating events and satisfying endings.
+
+The user chooses the story. Only then should production planning begin.
