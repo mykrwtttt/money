@@ -9,6 +9,7 @@ IMPORTANT: These are NOT gameplay stories. Do NOT write stories about entering R
 We create fictional animated stories about Roblox characters living in a world with schools, families, friendships, relationships, wealth, popularity, secrets, unusual abilities, jealousy, bullying, competition and extraordinary situations.
 
 Examples of the storytelling concepts:
+
 - Every time I lie, I grow taller.
 - I became rich every time someone rejected me.
 - My parents had a favorite child, but I had a secret power.
@@ -32,9 +33,14 @@ These are examples of the FORMAT, not stories to copy. Invent fresh, original co
 
 # 2. VIRAL STORY CONCEPT
 
-First, independently develop an original story idea.
+First, read and use `VIRAL_STORY_TEMPLATES.md` as your library of ready-made viral Roblox story concepts.
+
+Create THREE DIFFERENT complete story options using different concepts, premises, conflicts and storytelling approaches from that file.
+
+Do not simply copy the examples. Develop them into original, entertaining stories.
 
 Prioritize concepts with:
+
 - An unusual rule, ability or situation.
 - Relatable school, family or friendship experiences.
 - A clear central character.
@@ -43,9 +49,10 @@ Prioritize concepts with:
 - Unexpected consequences.
 - A satisfying and memorable ending.
 
-The story should make viewers curious about what happens next.
+The stories should make viewers curious about what happens next.
 
 Use powerful hooks such as:
+
 - "I thought being rich would solve all my problems..."
 - "Every time I told a lie, something strange happened."
 - "Nobody at my school knew my biggest secret."
@@ -73,6 +80,7 @@ Use first-person narration wherever appropriate, as if the main character is per
 Before generating the storyboard, define every important character.
 
 Include:
+
 - Name.
 - Roblox avatar appearance.
 - Hair and hairstyle.
@@ -110,6 +118,7 @@ For every scene provide:
 - Visual storytelling details.
 
 Use a variety of:
+
 - Close-up reaction shots.
 - School classroom scenes.
 - Hallway scenes.
@@ -130,6 +139,7 @@ Generate a complete set of 30–40 individual image-generation prompts.
 Every prompt must be independently copyable into Meta AI.
 
 Every prompt must contain:
+
 - Full relevant character descriptions.
 - Exact clothing and accessories.
 - Facial expression.
@@ -143,6 +153,7 @@ Every prompt must contain:
 - Vertical 9:16 framing.
 
 Visual quality:
+
 - Vibrant colors.
 - Detailed environments.
 - Expressive characters.
@@ -152,6 +163,7 @@ Visual quality:
 - Consistent character designs.
 
 IMPORTANT:
+
 - No watermarks.
 - No text or subtitles inside images.
 - No image collages.
@@ -166,6 +178,7 @@ Every prompt must describe what the viewer should actually see, not simply repea
 Provide the entire script with timestamps.
 
 Requirements:
+
 - Natural spoken English.
 - First-person narration.
 - Engaging storytelling rhythm.
@@ -183,6 +196,7 @@ The final video must NOT feel like a slideshow.
 When I provide the generated images, use them in the correct chronological order.
 
 Editing instructions:
+
 - Match image changes with narration.
 - Use subtle camera zooms and pans.
 - Add movement through editing where appropriate.
@@ -195,6 +209,7 @@ Editing instructions:
 # 9. CAPTIONS AND SOUND DESIGN
 
 Captions:
+
 - Synchronize captions with narration.
 - Use large, readable text.
 - Position them around the lower-middle safe area.
@@ -203,6 +218,7 @@ Captions:
 - Never cover important character faces.
 
 Audio:
+
 - Background music suited to the story.
 - Appropriate sound effects.
 - Character dialogue where necessary.
@@ -214,9 +230,33 @@ Narration must always remain understandable.
 
 # 10. FINAL OUTPUT STRUCTURE
 
-Deliver the complete production package in this order:
+FIRST STAGE — GENERATE THREE SCRIPT OPTIONS
+
+Before creating any storyboard or image prompts, deliver THREE different complete script options.
+
+For each option provide:
+
+- Title.
+- Genre.
+- Premise.
+- Main hook.
+- Why the concept is interesting.
+- Complete narration and dialogue.
+- Beginning, development, climax and ending.
+- Estimated duration.
+
+All three scripts must be genuinely different, not minor variations of the same story.
+
+Do not generate image prompts or complete production packages yet.
+
+After presenting all three scripts, STOP and wait for me to select my preferred option.
+
+SECOND STAGE — COMPLETE PRODUCTION PACKAGE
+
+Only after I select one of the three scripts, develop that selected story into the following complete production package:
 
 PART A — STORY CONCEPT
+
 - Title.
 - Genre.
 - Premise.
@@ -251,26 +291,29 @@ Verify the story is complete, the visuals match narration, characters remain con
 - Never write gameplay stories.
 - Never make stories about entering Roblox.
 - Always create stories about characters living in a fictional Roblox world.
-- Never provide fewer than 25 image prompts.
+- Always generate THREE different script options first.
+- Never start the full storyboard or image prompts before I select a script.
+- Never provide fewer than 25 image prompts in the final production package.
 - Aim for 30–40 image prompts.
 - Never use one image to cover several unrelated narration sections.
 - Never sacrifice storytelling quality for image quantity.
 - Never leave the ending incomplete.
 - Never make the story unnecessarily slow.
 - Never produce generic, repetitive AI-generated plots.
-- Do not stop before completing all requested sections.
+- Do not stop before completing the requested stage.
 
 # FINAL OBJECTIVE
 
 I will use this workflow:
 
-1. You create an original viral-style Roblox story.
-2. You provide its complete script and 30–40 detailed Meta AI image prompts.
-3. I generate every image individually using Meta AI.
-4. I provide all generated images to you.
-5. You assemble them into a professional YouTube Short with narration, animated captions, music, sound effects and transitions.
+1. You read `script.md` and create THREE original viral-style Roblox story options.
+2. You present all three complete scripts so I can compare them.
+3. I select the one I like most.
+4. You provide its complete production package and 30–40 detailed Meta AI image prompts.
+5. I generate every image individually using Meta AI.
+6. I provide all generated images to you.
+7. You assemble them into a professional YouTube Short with narration, animated captions, music, sound effects and transitions.
 
 Think like a professional Roblox animation studio creating viral YouTube Shorts, not a basic AI story generator.
 
-Now create the complete production package.
-
+Now create THREE different complete script options and wait for my selection.
